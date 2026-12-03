@@ -6,4 +6,8 @@ Gdy obsługa zostanie dodana, plik przypadku usuwa się w PR z poprawką i odśw
 
 > Plik generowany automatycznie (`python tools/unsupported_list.py`). Nie edytuj go ręcznie.
 
-_Brak zgłoszeń._
+Przypadków: **1**
+
+| Domena | Zgłoszono | CMP | Problem | Szczegóły |
+|---|---|---|---|---|
+| kangurklub.pl | 2026-12-03 | — | zgłoszenie ręczne | [kangurklub.pl.md](unsupported/kangurklub.pl.md) |
